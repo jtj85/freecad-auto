@@ -23,6 +23,7 @@ FreeCAD stays open when the AI is done.
 | `FREECAD_EXE` | The FreeCAD program to open | Found by itself |
 | `FREECAD_RPC_PORT` | The port of the addon's RPC server | `9875` |
 | `FREECAD_AUTO_WAIT_MS` | How long to wait for FreeCAD | `120000` |
+| `FREECAD_AUTO_PICTURES` | `1` adds a picture to every answer. Off, to save tokens | Off |
 
 ## Safety
 

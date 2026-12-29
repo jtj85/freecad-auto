@@ -11,7 +11,8 @@ import { delimiter, join } from "node:path";
 
 const PORT = Number(process.env.FREECAD_RPC_PORT || 9875);
 const WAIT_MS = Number(process.env.FREECAD_AUTO_WAIT_MS || 120000);
-const BRIDGE = ["--exclude-newer", "2026-12-27T00:00:00Z", "freecad-mcp==0.1.35"];
+// Pictures cost an AI many tokens. They are off unless FREECAD_AUTO_PICTURES=1; get_view works either way.
+const BRIDGE = ["--exclude-newer", "2026-12-27T00:00:00Z", "freecad-mcp==0.1.35", ...(process.env.FREECAD_AUTO_PICTURES === "1" ? [] : ["--only-text-feedback"])];
 const WINDOWS = process.platform === "win32";
 const say = (words) => process.stderr.write(`freecad-auto: ${words}\n`);
 
