@@ -15,7 +15,7 @@ These are the tools of freecad-mcp 0.1.35. FreeCAD opens by itself with your fir
 4. Change with `edit_object`. Don't delete and redraw.
 5. `execute_code` only for what these can't do: sketches, pads, pockets, saving, exporting. Keep the script short and print what you need. It has FreeCAD's full rights, so touch no file that the person did not name.
 6. Check with `get_object` after a change.
-7. Save with `doc.saveAs(path)`, and export STEP and STL into the person's Downloads folder under a new name. Tell them the full path. Never write over a file of theirs without asking.
+7. Save with `doc.saveAs(path)`, and export STEP and STL into the person's Downloads folder under a new name. Tell them the full path. Then show it in Open Maker: if you have a tool `bring_part`, give it the STEP file's full path, then call `draw` with a program whose `build(p)` returns `brought("the name it gave")`, or a dict of several such parts. Without that tool, skip that. Never write over a file of theirs without asking.
 
 ## Few tokens
 
