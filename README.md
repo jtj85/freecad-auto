@@ -12,7 +12,7 @@ A plugin for [Open Maker](https://github.com/afterlight-engineering/open-maker) 
 
 ## How it works
 
-`freecad-auto.mjs` is a small MCP server with no dependencies. When it starts, it looks whether FreeCAD's RPC server answers on `127.0.0.1:9875`. If not, it opens FreeCAD and waits up to two minutes. Meanwhile it starts `uvx freecad-mcp==0.1.35` and hands every message on unchanged. Only tool calls wait until FreeCAD answers.
+`freecad-auto.mjs` is a small MCP server with no dependencies. With the first tool call, and not before, it looks whether FreeCAD's RPC server answers on `127.0.0.1:9875`. If not, it opens FreeCAD and waits up to two minutes. From its start it runs `uvx freecad-mcp==0.1.35` and hands every message on unchanged. Only tool calls wait until FreeCAD answers.
 
 FreeCAD stays open when the AI is done.
 
