@@ -1,6 +1,6 @@
 ---
 name: freecad-auto
-description: FreeCAD, opened by itself. Use only when the person asks for FreeCAD. The first tool call may take up to two minutes while FreeCAD starts.
+description: FreeCAD, opened by itself. Use it when the person asks for FreeCAD, or wants a FreeCAD file, a technical drawing or a strength analysis. The first tool call may take up to two minutes while FreeCAD starts.
 ---
 
 # FreeCAD, opened by itself

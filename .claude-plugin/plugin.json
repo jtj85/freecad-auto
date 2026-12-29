@@ -1,6 +1,6 @@
 {
   "name": "freecad-auto",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Opens FreeCAD by itself when the AI needs it, then connects through freecad-mcp.",
   "license": "MIT"
 }

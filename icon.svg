@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="freecad-auto">
+  <rect width="96" height="96" rx="20" fill="#1f3a5f"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 22 62 33v24L40 68 18 57V33z"/>
+    <path d="M18 33l22 11 22-11M40 44v24"/>
+  </g>
+  <circle cx="68" cy="66" r="15" fill="#f2a33a"/>
+  <path d="M63 58v16l13-8z" fill="#1f3a5f"/>
+</svg>

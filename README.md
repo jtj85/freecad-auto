@@ -1,3 +1,5 @@
+<img src="icon.svg" width="96" alt="">
+
 # freecad-auto
 
 A plugin for [Open Maker](https://github.com/afterlight-engineering/open-maker) and other MCP clients. It opens FreeCAD by itself when your AI needs it, then connects through [freecad-mcp](https://github.com/neka-nat/freecad-mcp).
